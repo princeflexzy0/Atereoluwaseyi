@@ -5,7 +5,6 @@ Velqane (asset intelligence from space + ground, pilot open): https://velqane-pr
 RunMyJobPro: https://www.runmyjob.site
 Zuriqa (sandbox, pre-licence): https://zuriqa.up.railway.app
 GitHub: https://github.com/princeflexzy0
-Fiverr (hire me): https://www.fiverr.com/emmanuel__atere
 LinkedIn: https://www.linkedin.com/in/emmanuel-atere-908772209
 GENESIS (Business-in-a-Box): https://tapgate-hackmas-production.up.railway.app/
 Custom Construct: https://custom-construct-space-intelligence-production.up.railway.app
@@ -15,4 +14,3 @@ PLAI: https://frontend-production-2cc0.up.railway.app/
 AI Task Manager: https://www.aitaskmanager.pro
 Social Manager: https://github.com/princeflexzy0/Princeflexzy-Social-Manager-Ai
 Sports Predictor: private repo, daily Telegram/WhatsApp picks
-Upwork: https://www.upwork.com/freelancers/~017eda8d7e590da928
