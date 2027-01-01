@@ -14,5 +14,5 @@ Buildos: https://buildos.tech
 PLAI: https://frontend-production-2cc0.up.railway.app/
 AI Task Manager: https://www.aitaskmanager.pro
 Social Manager: https://github.com/princeflexzy0/Princeflexzy-Social-Manager-Ai
-Sports Predictor: https://github.com/princeflexzy0/sports-predictor
+Sports Predictor: private repo, daily Telegram/WhatsApp picks
 Upwork: https://www.upwork.com/freelancers/~017eda8d7e590da928
